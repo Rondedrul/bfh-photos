@@ -2,7 +2,7 @@
   "points": [
     {
       "id": "error",
-      "name": "Sorry, BFH actiefoto's zijn tijdelijk niet beschikbaar.",
+      "name": "Error (meer...)",
       "attraction": "Sorry, BFH actiefoto's zijn tijdelijk niet beschikbaar.",
       "counters": ["Sorry, BFH actiefoto's zijn tijdelijk niet beschikbaar."],
       "trigger": {"x": 251.13, "y": 63.78, "z": 284.05, "radius": 3},

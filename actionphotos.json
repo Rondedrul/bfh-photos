@@ -2,9 +2,9 @@
   "points": [
     {
       "id": "error",
-      "name": "Sorry, BFH actiefoto\'s zijn tijdelijk niet beschikbaar.",
-      "attraction": "Sorry, BFH actiefoto\'s zijn tijdelijk niet beschikbaar.",
-      "counters": ["Sorry, BFH actiefoto\'s zijn tijdelijk niet beschikbaar."],
+      "name": "Sorry, BFH actiefoto's zijn tijdelijk niet beschikbaar.",
+      "attraction": "Sorry, BFH actiefoto's zijn tijdelijk niet beschikbaar.",
+      "counters": ["Sorry, BFH actiefoto's zijn tijdelijk niet beschikbaar."],
       "trigger": {"x": 251.13, "y": 63.78, "z": 284.05, "radius": 3},
       "camera": {"x": 255.00, "y": 68.62, "z": 288.22, "yaw": 1200.3, "pitch": 27.1},
       "flashLight": false,
